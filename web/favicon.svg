@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#13151a"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#23262d" stroke-width="3"/>
+  <!-- Stylized racing chicane / pit-wall speed mark -->
+  <path d="M12 46L23 18H36.5C43.5 18 47.5 22.2 45.2 28.4C42.9 34.6 36.2 38 29.2 38H22.2L19 46H12Z" fill="#f2f3f5"/>
+  <path d="M24.6 31.6H30.2C33.8 31.6 36.8 29.9 37.8 27.3C38.7 24.9 37.1 23.4 33.7 23.4H27.7L24.6 31.6Z" fill="#13151a"/>
+  <!-- F1 red apex slash -->
+  <path d="M35.5 46L44.5 23H52.5L43.5 46H35.5Z" fill="#e10600"/>
+</svg>
