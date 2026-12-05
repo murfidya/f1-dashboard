@@ -8,8 +8,8 @@ import polars as pl
 
 TABLES = [
     "races", "results", "drivers", "constructors", "circuits", "status",
-    "driver_standings", "constructor_standings", "constructor_results",
-    "qualifying", "lap_times", "pit_stops", "sprint_results", "seasons",
+    "driver_standings", "constructor_standings",
+    "qualifying", "lap_times", "pit_stops", "sprint_results",
     "practice_sessions",
 ]
 
