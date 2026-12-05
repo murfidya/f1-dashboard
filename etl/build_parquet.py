@@ -1,4 +1,7 @@
-"""CSV -> cleaned Parquet + aggregates.  Usage: uv run python -m etl.build_parquet"""
+"""CSV -> cleaned Parquet + aggregates.
+Source: https://www.kaggle.com/datasets/samuelpombourcq/formula-1-world-championship-1950-2026
+Usage:  uv run python -m etl.build_parquet
+"""
 from pathlib import Path
 
 import polars as pl

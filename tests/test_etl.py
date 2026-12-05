@@ -28,3 +28,19 @@ def test_driver_career(out):
     h = c.filter((pl.col("surname") == "Hamilton") & (pl.col("forename") == "Lewis")).row(0, named=True)
     assert h["wins"] >= 100
     assert {"driverId", "wins", "podiums", "poles", "points", "seasons"} <= set(c.columns)
+
+
+def test_update_from_zip(tmp_path):
+    import zipfile
+    from etl.build_parquet import TABLES
+    from etl.update_data import update_from_zip
+
+    zpath = tmp_path / "f1.zip"
+    with zipfile.ZipFile(zpath, "w") as zf:
+        for t in TABLES:
+            zf.write(ROOT / f"{t}.csv", arcname=f"{t}.csv")
+
+    pq_out = tmp_path / "pq"
+    update_from_zip(zpath, pq_out)
+    assert (pq_out / "drivers.parquet").exists()
+    assert (pq_out / "driver_career.parquet").exists()
